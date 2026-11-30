@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.Rapp.history
+
+# Temporary files
+*.log
+*.tmp
+*.Rout
+
+# Credentials
+.env
+.env.*
+secrets.R
+
+# Genomic data
+*.vcf
+*.vcf.gz
+*.bcf
+*.bam
+*.bai
+*.cram
+*.fastq
+*.fastq.gz
+
+# Shiny deployment
+rsconnect/
+
+# Output directories
+output/
+results/
